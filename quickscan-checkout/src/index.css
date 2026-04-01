@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+/* html5-qrcode scanner styling overrides */
+#reader {
+  border: none !important;
+  border-radius: 1rem;
+  overflow: hidden;
+}
+
+#reader__scan_region {
+  background: #000;
+}
+
+#reader__dashboard {
+  padding: 1rem !important;
+  background: #fff;
+  border-top: 1px solid #f3f4f6;
+}
+
+#reader__dashboard_section_csr button {
+  background-color: #f97316 !important; /* orange-500 */
+  color: white !important;
+  border: none !important;
+  padding: 0.5rem 1rem !important;
+  border-radius: 0.5rem !important;
+  font-weight: 600 !important;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+#reader__dashboard_section_csr button:hover {
+  background-color: #ea580c !important; /* orange-600 */
+}
+
+#reader__status_span {
+  font-size: 0.75rem !important;
+  color: #6b7280 !important;
+}
+

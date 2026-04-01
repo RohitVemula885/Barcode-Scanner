@@ -1,0 +1,5 @@
+{
+  "name": "QuickScan Checkout",
+  "description": "A smart barcode scanner for quick product scanning, cart management, and UPI payment integration.",
+  "requestFramePermissions": ["camera"]
+}
